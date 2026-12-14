@@ -1,0 +1,67 @@
+/* Background gradient */
+.login-container {
+  background: linear-gradient(135deg, #a99aff, #d7c4fa, #c9c4fa);
+}
+
+/* Card styling */
+.login-card {
+  border-radius: 20px;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Cartoon avatar */
+.login-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+.login-avatar:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+/* Button styling */
+.btn-login {
+  background: #9e61ff;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.btn-login:hover {
+  background: #fff12e;
+  transform: scale(1.05);
+}
+
+/* Register link */
+.register-link {
+  color: #007bff;
+  font-weight: bold;
+  text-decoration: none;
+}
+.register-link:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Input fields hover + focus effect */
+.form-control {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:hover {
+  border-color: #007bff; /* blue border on hover */
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+.form-control:focus {
+  border-color: #0056b3; /* darker blue when focused */
+  box-shadow: 0 0 10px rgba(0, 86, 179, 0.6);
+}
